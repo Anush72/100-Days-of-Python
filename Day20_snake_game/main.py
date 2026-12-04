@@ -1,4 +1,4 @@
-from turtle import Screen, Turtle
+from turtle import Screen
 import time
 from snake import Snake
 
@@ -11,8 +11,11 @@ screen.tracer(0)
 
 # Snake
 snake = Snake()
-
-
+screen.listen()
+screen.onkey(key = "Up",fun=snake.up)
+screen.onkey(key = "Down", fun = snake.down)
+screen.onkey(key = "Left",fun=snake.left)
+screen.onkey(key = "Right",fun=snake.right)
 game_is_on = True
 while game_is_on:
     screen.update()
