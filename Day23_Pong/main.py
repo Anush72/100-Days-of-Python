@@ -12,7 +12,7 @@ screen.tracer(0)
 
 right_paddle= Paddle(x_axis = 470)
 left_paddle = Paddle(x_axis= -470)
-bal = Ball(y_speed=2,x_speed=2)
+ball = Ball(y_speed=2,x_speed=2)
 screen.listen()
 screen.onkey(fun=right_paddle.move_up,key='Up')
 screen.onkey(fun=left_paddle.move_up,key='w')
@@ -20,13 +20,15 @@ screen.onkey(fun=right_paddle.move_down,key='Down')
 screen.onkey(fun=left_paddle.move_down,key='s')
 game_on = True
 while game_on:
-    bal.move_ball()
+    ball.move_ball()
+    ball.paddle_collision(right_paddle.xcor(),right_paddle.ycor())
+    ball.paddle_collision(left_paddle.xcor(),left_paddle.ycor())
+    ball.reset_ball()
     screen.update()
     time.sleep(0.01)
 
 
 
-# screen.onkey(fun=move_up,key='Up')
 
 
 screen.exitonclick()
