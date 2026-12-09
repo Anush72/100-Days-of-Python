@@ -38,4 +38,5 @@ Welcome to my **100 Days of Python** learning journey!
 |**Day 18**| Turtle Library  | Hirst Painting
 |**Day 19**| Classes and Instances, Higher Order Function, Coordinates in turtle | etch sketch, Turtle Race
 |**Day 20**|Geometry of screen| Snake Game
-|**Day 21**|Class Inheritance| Snake Game
+|**Day 21 and 22**|Class Inheritance| Snake Game
+|**Day 23 **|Connecting different OOP classes in same program, coordinates of turtle screen| Pong Game
