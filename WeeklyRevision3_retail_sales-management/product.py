@@ -1,4 +1,5 @@
 # product class
+import prettytable
 
 class Product:
     def __init__(self,product_id,name,quantity,cost_price,sale_price):
@@ -9,8 +10,10 @@ class Product:
         self.sale_price = sale_price
     # Display Product
     def display_product(self):
-        print(f"Product ID: {self.product_id}\nname: {self.name}"
-              f"\nQuantity: {self.quantity}\nCost Price: {self.cost_price}\nSale Price: {self.sale_price} ")
+        table = prettytable.PrettyTable()
+        table.field_names = ["Product ID", "Name", "Quantity", "Cost Price", "Sale Price"]
+        table.add_row([self.product_id,self.name,self.quantity,self.cost_price,self.sale_price])
+        print(table)
 
 
 
