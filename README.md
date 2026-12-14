@@ -40,3 +40,4 @@ Welcome to my **100 Days of Python** learning journey!
 |**Day 20**|Geometry of screen| Snake Game
 |**Day 21 and 22**|Class Inheritance| Snake Game
 |**Day 23**|Connecting different OOP classes in same program, coordinates of turtle screen| Pong Game
+|**Day 24**|OOP, object management, collision detection and a little mathematics| Turtle Racing Game
