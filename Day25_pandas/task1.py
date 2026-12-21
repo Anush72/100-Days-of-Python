@@ -1,5 +1,6 @@
-import pandas as pd
+# importing library
 
+import pandas as pd
 
 df = pd.read_csv('weather_data.csv')
 print(df)
