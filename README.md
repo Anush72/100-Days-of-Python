@@ -42,3 +42,4 @@ Welcome to my **100 Days of Python** learning journey!
 |**Day 22**|Connecting different OOP classes in same program, coordinates of turtle screen| Pong Game
 |**Day 23**|OOP, object management, collision detection and a little mathematics| Turtle Racing Game
 |**Day 24**|Relative Path, Absolute Path, Working with Files| Mail Merger
+|**Day 25**|Pandas, Working with Pandas Rows and Columns| Squirrel, US STATE NAME Guessing
